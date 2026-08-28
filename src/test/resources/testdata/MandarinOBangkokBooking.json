@@ -1,0 +1,12 @@
+[
+  {
+    "siteUrl": "https://mo-com-dev.sitecore.moweb-acc.com/en",
+    "hotel": "Bangkok",
+    "expectedBangkokUrl": "https://mo-com-dev.sitecore.moweb-acc.com/en/bangkok/chao-phraya-river?search=bangkok",
+    "checkInDate": "15 September 2026",
+    "cookieOption": "ACCEPT ALL COOKIES",
+    "cta": "BOOK STAY",
+    "button": "CONTINUE",
+    "expectedResult": "The homepage loads successfully and the cookie consent popup is displayed.\nThe user can click ACCEPT ALL COOKIES and the popup is closed.\nThe Hotels & Resorts navigation link is available and clickable.\nBangkok can be selected successfully.\nThe user is navigated to the Mandarin Oriental, Bangkok page with the expected URL.\nThe BOOK STAY CTA is displayed and clickable.\nThe user can select 15 September 2026 as the stay/check-in date.\nClicking CONTINUE successfully proceeds to the next step of the booking flow."
+  }
+]
