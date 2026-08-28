@@ -1,0 +1,12 @@
+[
+  {
+    "cookieBannerTitle": "HELP US IMPROVE YOUR DIGITAL EXPERIENCE",
+    "acceptCookiesLabel": "ACCEPT ALL COOKIES",
+    "menuLabel": "Hotels & Resorts",
+    "cityName": "Bangkok",
+    "bookStayLabel": "BOOK STAY",
+    "continueLabel": "CONTINUE",
+    "expectedUrl": "https://mo-com-dev.sitecore.moweb-acc.com/en/bangkok/chao-phraya-river?search=bangkok",
+    "expectedCartVerificationText": "product is displaying in cart."
+  }
+]
