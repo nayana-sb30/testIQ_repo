@@ -1,0 +1,11 @@
+[
+  {
+    "cookieHeading": "HELP US IMPROVE YOUR DIGITAL EXPERIENCE",
+    "acceptCookiesText": "ACCEPT ALL COOKIES",
+    "hotelsAndResortsText": "Hotels & Resorts",
+    "cityName": "Bangkok",
+    "bookStayText": "BOOK STAY",
+    "continueText": "CONTINUE",
+    "expectedResult": "the \"HELP US IMPROVE YOUR DIGITAL EXPERIENCE\" cookie consent popup is displayed. / that the cookie consent popup is closed. / that the user is navigated to the Mandarin Oriental, Bangkok page. / the URL is https://mo-com-dev.sitecore.moweb-acc.com/en/bangkok/chao-phraya-river?search=bangkok. / product is displaying in cart."
+  }
+]
