@@ -1,0 +1,11 @@
+[
+  {
+    "cookiePopupTitle": "HELP US IMPROVE YOUR DIGITAL EXPERIENCE",
+    "acceptCookiesButtonText": "ACCEPT ALL COOKIES",
+    "hotelsAndResortsText": "Hotels & Resorts",
+    "destinationCity": "Bangkok",
+    "expectedPopupDisplayedMessage": "the \"HELP US IMPROVE YOUR DIGITAL EXPERIENCE\" cookie consent popup is displayed.",
+    "expectedPopupClosedMessage": "that the cookie consent popup is closed.",
+    "expectedNavigationMessage": "that the user is navigated to the Mandarin Oriental, Bangkok page."
+  }
+]
